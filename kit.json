@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "sonic-adventure-2-dreamcast-toolkit",
+  "name": "Sonic Adventure 2 Co-op Kit",
+  "system": "Sega Dreamcast",
+  "edition": "USA v1.0",
+  "mode": "2-4 players race and fight together",
+  "requirements": "Sonic Adventure 2 USA v1.0 ROM, Sega Dreamcast emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/sonic-adventure-2-dreamcast-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
